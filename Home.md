@@ -2,7 +2,7 @@
 # Iteration 1  
 # # Requirements
 | -----------------------   |    --------------------------------------------------------------------     |<br/>
-| Section/ Requirement ID   |    Requirement Definition                                                   |<br/>
+| **Section/ Requirement ID**   |    **Requirement Definition**                                           |<br/>
 | FR1.0.	            |    The system SHALL allow the admin to sign in.                             |<br/>
 | FR1.1	                    |    The system SHALL accept user credentials.                                |<br/>
 | FR1.1.1	            |    The system SHALL allow the admin to enter the measurements.              |<br/>
